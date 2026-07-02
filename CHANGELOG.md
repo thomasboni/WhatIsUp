@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.15.0](https://github.com/AurevLan/WhatIsUp/compare/v1.14.3...v1.15.0) (2026-07-02)
+
+
+### Added
+
+* **mobile:** Android back button, background WS suspension, POST_NOTIFICATIONS (B2) ([#227](https://github.com/AurevLan/WhatIsUp/issues/227)) ([745d4f2](https://github.com/AurevLan/WhatIsUp/commit/745d4f20de857c0a1a01193f690423b59287ecdd))
+
+
+### Fixed
+
+* **frontend:** global API error toast — no more silent request failures (A1) ([#226](https://github.com/AurevLan/WhatIsUp/issues/226)) ([42efef4](https://github.com/AurevLan/WhatIsUp/commit/42efef43ab801dca5b22cc1de8631dd7ebd54a4b))
+* **security:** complete audit log coverage for config mutations (audit M3) ([#223](https://github.com/AurevLan/WhatIsUp/issues/223)) ([bb9aeed](https://github.com/AurevLan/WhatIsUp/commit/bb9aeeded930e077068e02be8db3fb63628b72b7))
+* **security:** harden probe trust — scope-bind results + key rotation (audit H1/H2) ([#224](https://github.com/AurevLan/WhatIsUp/issues/224)) ([ffc3deb](https://github.com/AurevLan/WhatIsUp/commit/ffc3debe80c1d1f733c75622add43a642e57e033))
+* **security:** reject create_channel when team_id is not the caller's team (A3) ([#222](https://github.com/AurevLan/WhatIsUp/issues/222)) ([61a156e](https://github.com/AurevLan/WhatIsUp/commit/61a156ef5f575cbd48d6d83da7e355b74567ce74))
+* **security:** scope WebSocket fan-out per tenant (audit M1) ([#225](https://github.com/AurevLan/WhatIsUp/issues/225)) ([222f96c](https://github.com/AurevLan/WhatIsUp/commit/222f96c2b27eea50202864fd89b7ce00caf1442f))
+
+
+### Docs
+
+* **features:** bump version footer for v1.14.3 ([#206](https://github.com/AurevLan/WhatIsUp/issues/206)) ([3e0d0aa](https://github.com/AurevLan/WhatIsUp/commit/3e0d0aa36f62e427e9bb3dee225ce9b6e54641a6))
+* **readme:** refresh for v1.14 — badges, recent releases, probe env fixes ([#210](https://github.com/AurevLan/WhatIsUp/issues/210)) ([720d967](https://github.com/AurevLan/WhatIsUp/commit/720d9677adfe922ed4f4b021383fde658a0fd19b))
+
 ## [1.14.3](https://github.com/AurevLan/WhatIsUp/compare/v1.14.2...v1.14.3) (2026-06-16)
 
 
